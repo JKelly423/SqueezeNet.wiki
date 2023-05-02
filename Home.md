@@ -31,7 +31,7 @@ Coordinating a targeted short squeeze like this using social media was the first
 
 Grabbing the stock data was the easiest part. We just downloaded a CSV file from Yahoo with the specified dates. The CSV file gave us opening and closing prices, average daily price, and trade volume for each day. There was no need to access the Yahoo API because the CSV file was well formatted. Why would we do more work if we don’t need to?
 
-The next step was to grab posts from r/WallStreetBets to analyze them. We found an API on GitHub called PushShift API that would let us scrape Reddit posts with more parameters like time, size, and attribute. However, we later found a data set on Kaggle that had already been processed so we simply downloaded it as a CSV. This data set had posts from r/WallStreetBets all the way from 2012. In the end, we did not have to scrape data which saved us some time.
+The next step was to grab posts from r/WallStreetBets to analyze them. We found an API on GitHub called PushShift API that would let us scrape Reddit posts with more parameters like time, size, and attribute. However, we later found [a data set on Kaggle](https://www.kaggle.com/datasets/unanimad/reddit-rwallstreetbets) that had already been processed so we simply downloaded it as a CSV. This data set had posts from r/WallStreetBets all the way from 2012. In the end, we did not have to scrape data which saved us some time.
 
 ## Preprocessing
 
